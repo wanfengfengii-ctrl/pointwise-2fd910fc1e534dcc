@@ -1,0 +1,24 @@
+{
+  "profile": {
+    "id": "foyer-2x2", "rows": 3, "slots": 3, "glyph_rows": 2, "glyph_cols": 2,
+    "builtins": {"B": ["11", "00"]}
+  },
+  "old": [
+    {"char": "甲", "slot": 0, "pixels": ["10", "01"]},
+    {"char": "乙", "slot": 1, "pixels": ["01", "10"]}
+  ],
+  "new": [
+    {"char": "乙", "slot": 0, "pixels": ["01", "10"]},
+    {"char": "甲", "slot": 1, "pixels": ["10", "01"]}
+  ],
+  "sheet": {
+    "program": "公益小剧场晚场", "beat_range": [1, 6],
+    "cues": [
+      {"name": "入场", "beat": 1, "row": 1, "text": "甲"},
+      {"name": "候场", "beat": 2, "row": 2, "text": "乙"},
+      {"name": "再提示", "beat": 3, "row": 1, "text": "甲"},
+      {"name": "值班信号", "beat": 4, "row": 3, "text": "B"},
+      {"name": "谢幕", "beat": 6, "row": 1, "text": "甲"}
+    ]
+  }
+}
